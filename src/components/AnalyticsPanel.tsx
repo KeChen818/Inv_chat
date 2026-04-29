@@ -79,7 +79,7 @@ export function AnalyticsPanel({ items, entity }: Props) {
   const total = items.length || 1;
   const hPct = (stats.healthy.length / total) * 100;
   const lPct = (stats.low.length / total) * 100;
-  const cPct = (stats.critical.length / total) * 100;
+  const _cPct = (stats.critical.length / total) * 100; void _cPct;
   const donut = `conic-gradient(
     #22c55e 0% ${hPct}%,
     #f59e0b ${hPct}% ${hPct + lPct}%,
